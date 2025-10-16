@@ -1,0 +1,11 @@
+[project]
+name = "graphic"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.design-marketplace]
+path = "contracts/design-marketplace.clar"
+depends_on = []
